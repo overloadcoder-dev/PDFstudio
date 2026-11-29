@@ -1,0 +1,49 @@
+{
+  "name": "pdfstudio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.21.0 || ^24.11.0 || >=26.0.0"
+  },
+  "scripts": {
+    "predev": "node scripts/stage-assets.mjs",
+    "dev": "nuxt dev",
+    "pregenerate": "node scripts/stage-assets.mjs",
+    "generate": "nuxt generate",
+    "preview": "node scripts/serve-static.mjs",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "latest",
+    "@lucide/vue": "^1.83.0",
+    "@pinia/nuxt": "latest",
+    "@tailwindcss/vite": "latest",
+    "@tesseract.js-data/chi_sim": "^1.0.0",
+    "@tesseract.js-data/chi_tra": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/msa": "^1.0.0",
+    "fabric": "latest",
+    "fflate": "^0.8.3",
+    "nuxt": "^4.7.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "latest",
+    "pinia": "latest",
+    "tailwindcss": "latest",
+    "tesseract.js": "^7.0.0",
+    "vue": "latest"
+  },
+  "overrides": {
+    "readdir-glob": { "minimatch": "^11.0.1" }
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "^24.0.0",
+    "typescript": "latest",
+    "vitest": "latest",
+    "vue-tsc": "latest"
+  }
+}

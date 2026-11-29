@@ -1,0 +1,14 @@
+node_modules/
+.nuxt/
+.output/
+dist
+public/ocr-assets/
+public/licenses/
+.data/
+coverage/
+*.local.log
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
